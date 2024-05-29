@@ -1,11 +1,11 @@
 {
   "name": "goldpriceupdate",
   "scripts": {
-    "build": "npx tsc",
-    "start": "node ./dist/app.js",
+    "build": "node init && npx tsc",
+    "start": "node init && node ./dist/app.js",
     "dev_f": "concurrently \"npx tsc --watch\" \"nodemon -q app.js\"",
     "dev_3": "ts-node --watch app.ts",
-    "dev": "ts-node-dev --respawn ./app.ts",
+    "dev": "node init && ts-node-dev --respawn ./app.ts",
     "test": "ts-node  src/utils/utils.ts",
     "sendtestmail": "ts-node src/test/brevo.ts",
     "language-add": "ts-node src/scripts/upload_language.ts",
